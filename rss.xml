@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜AI没有破解RSA，出问题的是抗量子算法</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-01-A-ai-rsa-rumor-lattice</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-01-A-ai-rsa-rumor-lattice</guid>
+		<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[昨晚大饼一度跌破59k，今早又拉回60k上方。11月28日，一个做应用开发的程序员在社交平台上发了一句话：某家前沿AI实验室，已经攻破了RSA-2048。没有实验室的名字，没有论文，也没有任何可以复现的东西。]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜WLFI闪崩，孙哥维权</title>
 		<link>https://blockcoach.com/2026/202611/2026-11-30-A-wlfi-crash-sun-rights</link>
 		<guid>https://blockcoach.com/2026/202611/2026-11-30-A-wlfi-crash-sun-rights</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202611/2026-11-05-A-democrats-win-btc-80k</guid>
 		<pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[四天之后，今早大饼（BTC）重回8万刀。这番反弹，着实是个意外。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜从币安被盗调查报告看木桶效应与单点失败</title>
-		<link>https://blockcoach.com/2026/202611/2026-11-04-A-wooden-barrel-single-point</link>
-		<guid>https://blockcoach.com/2026/202611/2026-11-04-A-wooden-barrel-single-point</guid>
-		<pubDate>Wed, 04 Nov 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[大饼（BTC）继续回落至100日线76.8k附近。美国中期选举日刚过，盘面没什么反应，成交量比前几日还淡了一些。]]></description>
 	</item>
   
 	</channel>
