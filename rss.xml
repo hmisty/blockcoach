@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜那个批评比特币的人走了</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-02-A-buffett-passes-away</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-02-A-buffett-passes-away</guid>
+		<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[隔夜，大饼从58k一线拉回60k上方，盘面刚有一点缓过来的意思，早上又骤然转跌，跌破6万刀。一早听到新闻，伯克希尔·哈撒韦公司发出一则很短的公告：公司名誉董事长沃伦·巴菲特（Warren Buffett）于当地时间12月1日安详离世，享年96岁[1]。]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜AI没有破解RSA，出问题的是抗量子算法</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-01-A-ai-rsa-rumor-lattice</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-01-A-ai-rsa-rumor-lattice</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202611/2026-11-06-A-quantum-landmine</guid>
 		<pubDate>Fri, 06 Nov 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[隔夜大饼80k上方没站稳，摔了下来。开发者邮件列表里冒出来一个新词儿。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜民主党大获全胜，大饼反弹重回8万</title>
-		<link>https://blockcoach.com/2026/202611/2026-11-05-A-democrats-win-btc-80k</link>
-		<guid>https://blockcoach.com/2026/202611/2026-11-05-A-democrats-win-btc-80k</guid>
-		<pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[四天之后，今早大饼（BTC）重回8万刀。这番反弹，着实是个意外。]]></description>
 	</item>
   
 	</channel>
