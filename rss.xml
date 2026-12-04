@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜满仓实证：AI+量子根本攻不破比特币</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-04-A-panic-peak-full-position</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-04-A-panic-peak-full-position</guid>
+		<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[昨天下午教链打球时看了一眼手机，发现大饼（BTC）竟然跳水了。中午从59k直线坠落，下午四点一过，直接击穿11/21插针低点55.1k，一路跌到52k，跌穿了“已实现价格”（约52.8k）。到了晚上，市场恐慌情绪持续蔓延，价格进一步向下，最低竟然刺到50.8k，差一点就破5字头、再见4字头了。不消说，多头肯定是被血洗。]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜创纪录的ETF流出，别怕</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-03-A-etf-outflow-basis-trade</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-03-A-etf-outflow-basis-trade</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202611/2026-11-10-A-vitalik-returns-to-sov</guid>
 		<pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[过去24h，大饼从75k继续跌落。11月8日，以太坊创始人Vitalik Buterin（V神）发了一条长帖，说以太坊该把重心（重新）放到价值存储上，不必再靠手续费销毁撑住估值[1]。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜从钱包被盗看四种安全策略</title>
-		<link>https://blockcoach.com/2026/202611/2026-11-09-A-four-security-strategies</link>
-		<guid>https://blockcoach.com/2026/202611/2026-11-09-A-four-security-strategies</guid>
-		<pubDate>Mon, 09 Nov 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[大饼重回75k，行情本身没什么好说的。一早起来，看到钱包基础设施又发生了安全事故。]]></description>
 	</item>
   
 	</channel>
