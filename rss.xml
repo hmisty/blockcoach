@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜比特币抗量子的三条路线</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-08-A-pq-three-paths</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-08-A-pq-three-paths</guid>
+		<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[隔夜大饼（BTC）回守47k附近。一大清早，比特币开发者论坛上一份抗量子设计草案在网络上开始传播。12月3日，九位开发者刚以个人名义联署，承诺在2027年1月底前交出后量子BIP；今天，十位开发者拿出了第一份具体设计。量子恐慌和41k的BTC刚刚过去4天，比特币社区已经拿出了三份抗量子方案：其中两份（PQB和PQSB）已经在当前主网跑通，PQSB-segwit版本更是无需矿工配合就能广播；第三份则]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜AI造神运动可以休矣</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-07-A-ai-deification-must-end</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-07-A-ai-deification-must-end</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202611/2026-11-16-A-third-outcome</guid>
 		<pubDate>Mon, 16 Nov 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[11月上半月，BTC从80k上方加速下跌，一路跌到65k附近。自从11月4日向30日均线（81k）反弹遇阻，5日再次跌落并击穿100日均线（77k）以来，价格便如落雨一般加速下坠：5日跌破80k，13日跌破70k，15日最低下探至62k，随后拉回65k一线。到16日，价格在65k附近勉强站住。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜黄仁勋辞职，比特币大跌</title>
-		<link>https://blockcoach.com/2026/202611/2026-11-13-A-jensen-huang-resigns-btc-slides</link>
-		<guid>https://blockcoach.com/2026/202611/2026-11-13-A-jensen-huang-resigns-btc-slides</guid>
-		<pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[昨晚10点左右的时候，全球市值最大公司、AI芯片生产商英伟达发出一份公告：创始人黄仁勋即日起辞去公司总裁、首席执行官及董事会成员的全部职务，即刻生效。现任首席财务官接任临时首席执行官，董事会已经启动新任首席执行官的遴选程序。]]></description>
 	</item>
   
 	</channel>
