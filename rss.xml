@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜量子盗币就像开直升机抢银行</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-09-A-freeze-vote</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-09-A-freeze-vote</guid>
+		<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[2009年9月23日凌晨，瑞典，几个人偷了一架直升机，降落在首都斯德哥尔摩南郊一家现金押运公司金库的屋顶。他们用大锤砸开屋顶玻璃金字塔的一角，钻进楼里，在楼内引爆炸药，把几袋现金搬上直升机，扬长而去。从降落到起飞，前后不到半个小时。偷了多少钱倒在其次，开直升机作案是不是狂拽酷炫吊炸天？案子破得也快：四天后，警方逮捕了六名嫌疑人，其中一名是直升机飞行员。]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜比特币抗量子的三条路线</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-08-A-pq-three-paths</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-08-A-pq-three-paths</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202611/2026-11-17-A-liquidation-anchor-60k</guid>
 		<pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[周日夜里，大饼一度跌到62k，是9月以来的最低位。统计显示，滚动24小时里全市场被强制平掉的仓位超过20亿美刀，其中大约18亿是多头[1]。到周一早间，价格又拉回65k一线。今早依然在这个地方盘旋。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜BTC横盘65k妙妙区间</title>
-		<link>https://blockcoach.com/2026/202611/2026-11-16-A-third-outcome</link>
-		<guid>https://blockcoach.com/2026/202611/2026-11-16-A-third-outcome</guid>
-		<pubDate>Mon, 16 Nov 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[11月上半月，BTC从80k上方加速下跌，一路跌到65k附近。自从11月4日向30日均线（81k）反弹遇阻，5日再次跌落并击穿100日均线（77k）以来，价格便如落雨一般加速下坠：5日跌破80k，13日跌破70k，15日最低下探至62k，随后拉回65k一线。到16日，价格在65k附近勉强站住。]]></description>
 	</item>
   
 	</channel>
