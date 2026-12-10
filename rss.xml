@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜比特币又摸5万，美联储如期加息</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-10-A-bitcoin-reclaims-50k-fed-hike</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-10-A-bitcoin-reclaims-50k-fed-hike</guid>
+		<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[12月9日上午11点，BTC还在47k附近。接下来的十五个小时，它一路拉升到51k，像是有人提前押注美联储这次不会太鹰派。12月10日凌晨3点，美联储公布结果：加息25个基点，联邦基金利率升到4.00%到4.25%，12票全部赞成。消息出来，BTC在一个小时内从51k下跌到49k。从4点到7点，它又反弹到50k上方；8点，卖压重新出现，价格跌破此前3点小时线的下影线低点，一直退到30小时均线48.]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜量子盗币就像开直升机抢银行</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-09-A-freeze-vote</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-09-A-freeze-vote</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202611/2026-11-18-A-capitulation-62k-last-line</guid>
 		<pubDate>Wed, 18 Nov 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[隔夜，大饼在64k上方开始显露出暂时企稳的迹象。就在多空反复拉锯的时候，Glassnode发了一份报告《投降遇上支撑》[1]。报告中把这轮下跌称为：投降式抛售。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜20亿清算之后，6万刀成了共同锚点</title>
-		<link>https://blockcoach.com/2026/202611/2026-11-17-A-liquidation-anchor-60k</link>
-		<guid>https://blockcoach.com/2026/202611/2026-11-17-A-liquidation-anchor-60k</guid>
-		<pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[周日夜里，大饼一度跌到62k，是9月以来的最低位。统计显示，滚动24小时里全市场被强制平掉的仓位超过20亿美刀，其中大约18亿是多头[1]。到周一早间，价格又拉回65k一线。今早依然在这个地方盘旋。]]></description>
 	</item>
   
 	</channel>
