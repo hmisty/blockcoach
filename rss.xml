@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜抗量子的三份账单：工程账、权力账、覆盖账</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-11-A-quantum-bill</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-11-A-quantum-bill</guid>
+		<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[BTC昨天上午还在49k附近，晚上美国11月CPI公布后一路下滑，今天早上跌破47k[7][8]。市场在给两件事定价：一件是通胀同比3.7%、2027年还要再加两次息的紧缩路径；另一件是抗量子的时间表和三份账单。]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜比特币又摸5万，美联储如期加息</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-10-A-bitcoin-reclaims-50k-fed-hike</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-10-A-bitcoin-reclaims-50k-fed-hike</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202611/2026-11-19-A-minutes-say-cut-market-bets-hike</guid>
 		<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[隔夜今晨大饼再次掉头向下，再度进逼62k，几乎触碰到上周日低点（62k）。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜投降信号出现，62k最后防线</title>
-		<link>https://blockcoach.com/2026/202611/2026-11-18-A-capitulation-62k-last-line</link>
-		<guid>https://blockcoach.com/2026/202611/2026-11-18-A-capitulation-62k-last-line</guid>
-		<pubDate>Wed, 18 Nov 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[隔夜，大饼在64k上方开始显露出暂时企稳的迹象。就在多空反复拉锯的时候，Glassnode发了一份报告《投降遇上支撑》[1]。报告中把这轮下跌称为：投降式抛售。]]></description>
 	</item>
   
 	</channel>
