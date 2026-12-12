@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜处置中本聪：冻币、停格式、废算法、还是放任自流？</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-12-A-satoshi-coins-deadline</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-12-A-satoshi-coins-deadline</guid>
+		<pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[昨天夜里BTC跌到46.4k，今早又回到47.4k。就在这个当口，BitGo的CEO Mike Belshe在The Block的播客节目《The Starting Block》里说了一句反常识的话。]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜抗量子的三份账单</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-11-A-quantum-bill</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-11-A-quantum-bill</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202611/2026-11-20-A-third-touch-bottom</guid>
 		<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[大饼遭遇“黑色星期五”，今晨跌破62k，最低触及61.4k。拉到2026年这一年，无论是日线还是周线，都能看到十分明显的三次下探测试60k附近这个“底部区域”（暂时的）。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜美联储10月纪要：一次险胜</title>
-		<link>https://blockcoach.com/2026/202611/2026-11-19-A-minutes-say-cut-market-bets-hike</link>
-		<guid>https://blockcoach.com/2026/202611/2026-11-19-A-minutes-say-cut-market-bets-hike</guid>
-		<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[隔夜今晨大饼再次掉头向下，再度进逼62k，几乎触碰到上周日低点（62k）。]]></description>
 	</item>
   
 	</channel>
