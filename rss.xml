@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜大恐慌还是大乌龙？</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-13-A-panic-or-false-alarm</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-13-A-panic-or-false-alarm</guid>
+		<pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[大饼回到48k上方，两天涨了约3%。盘面这一块实在乏善可陈，市场似乎也早已接受了目前的状态。密码学恐慌仍未散去。昨天，12月12号，比特币开发者论坛上出了一篇帖子，标题很尖锐：《为什么比特币需要尽快离开secp256k1》。写帖子的人叫Tim Ruffing，Blockstream的密码学家，比特币签名库的主要维护者之一；他要换掉的，是比特币签名用的那条椭圆曲线，2008年中本聪选中的secp25]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜处置中本聪：冻币、停格式、废算法、还是放任自流？</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-12-A-satoshi-coins-deadline</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-12-A-satoshi-coins-deadline</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202611/2026-11-21-A-needle-at-55k</guid>
 		<pubDate>Sat, 21 Nov 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[周六的一天是惊心动魄的。英伟达动荡引发AI泡沫破裂恐慌加上Anthropic上市抽干流动性，美股结结实实地开始下跌。美联储唱鹰，宏观流动性预期雪上加霜。AI板块崩塌叠加加息预期，和2022年底FTX崩盘叠加加息预期异曲同工，让加密市场终于还是踩着四年周期的熊市年底跌出了新低。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜第三次“触底”</title>
-		<link>https://blockcoach.com/2026/202611/2026-11-20-A-third-touch-bottom</link>
-		<guid>https://blockcoach.com/2026/202611/2026-11-20-A-third-touch-bottom</guid>
-		<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[大饼遭遇“黑色星期五”，今晨跌破62k，最低触及61.4k。拉到2026年这一年，无论是日线还是周线，都能看到十分明显的三次下探测试60k附近这个“底部区域”（暂时的）。]]></description>
 	</item>
   
 	</channel>
