@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜Anthropic CEO点名ECC？谣言！</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-14-A-anthropic-ecc-rumor</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-14-A-anthropic-ecc-rumor</guid>
+		<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[大饼（BTC）周线收在47.6k，九周连跌终于打住。盘面安静。一大清早，教链就看到有人推送一条惊人的消息：美国Anthropic公司CEO Dario Amodei在今早刚刚接受CBS采访时说，他们的AI模型9月份就发现了针对椭圆曲线密码学（ECC）的攻击路径，其他前沿实验室，包括OpenAI，在几个月内也独立复现了类似发现。]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜大恐慌还是大乌龙？</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-13-A-panic-or-false-alarm</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-13-A-panic-or-false-alarm</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202611/2026-11-23-A-right-side-kill</guid>
 		<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[在经历了上周的「黑色星期五」和周六的针刺55.1k之后，大饼接连修复，周一早晨已回升至6万刀上方。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜大饼针刺55k</title>
-		<link>https://blockcoach.com/2026/202611/2026-11-21-A-needle-at-55k</link>
-		<guid>https://blockcoach.com/2026/202611/2026-11-21-A-needle-at-55k</guid>
-		<pubDate>Sat, 21 Nov 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[周六的一天是惊心动魄的。英伟达动荡引发AI泡沫破裂恐慌加上Anthropic上市抽干流动性，美股结结实实地开始下跌。美联储唱鹰，宏观流动性预期雪上加霜。AI板块崩塌叠加加息预期，和2022年底FTX崩盘叠加加息预期异曲同工，让加密市场终于还是踩着四年周期的熊市年底跌出了新低。]]></description>
 	</item>
   
 	</channel>
