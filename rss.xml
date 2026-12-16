@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜惊险一跃</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-16-A-a-thrilling-jump</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-16-A-a-thrilling-jump</guid>
+		<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[隔夜BTC又开始下行，再次跌破45k。深熊期的市场上，就没有什么好消息。不是财库公司清仓了，就是矿工已经在水下50%（挖一枚亏一半，挖得越多亏得越多），再不然就是让人听到麻木的密码学攻击进展，真真假假的，一会儿某某团队破解某类椭圆曲线，一会儿某某大学发表了攻击椭圆曲线算法的论文，时不时还有读者朋友给教链发来消息，表达对比特币地基被撼动的担忧。]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜是否应当捍卫放任个人财产被窃取的权利</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-15-A-satoshi-freeze-mallers</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-15-A-satoshi-freeze-mallers</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202611/2026-11-25-A-shape-of-high-yield</guid>
 		<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[周三BTC继续在6万刀一线盘整。前段时间，教链的熊市建仓计划进入收官阶段，因此把最后一批弹药从Spark Savings里全部提了出来。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜这世界的颠狂超出AI的想象</title>
-		<link>https://blockcoach.com/2026/202611/2026-11-24-A-ai-cannot-speculate</link>
-		<guid>https://blockcoach.com/2026/202611/2026-11-24-A-ai-cannot-speculate</guid>
-		<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[昨晚太平洋彼岸忽然传来被董事会逼迫辞任英伟达CEO的黄仁勋又被董事会全票请回公司的消息，英伟达股价掉头向上爆拉，美股暴涨，加密市场跟着大举反弹，BTC当日从60k上方一度拉到近65k，日内最高涨超5%。]]></description>
 	</item>
   
 	</channel>
