@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜一篇AI论文，如何被吹成比特币危机</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-17-A-ai-paper-bitcoin-crisis</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-17-A-ai-paper-bitcoin-crisis</guid>
+		<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[隔夜大饼在44k一线徘徊，市场情绪正冷。比行情更冷的是这两天流传的一条消息：一位清华研究者用OpenAI的模型，找到了攻击比特币椭圆曲线密码学的新算法。]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜大饼惊险一跃</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-16-A-a-thrilling-jump</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-16-A-a-thrilling-jump</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202611/2026-11-26-A-veterans-afraid-to-buy</guid>
 		<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[大饼（BTC）隔夜最低回落至57.3k，早上却又突然反弹拉回6万刀上方。针扎下去的时候，喊着抄底的人反而不敢动了。拉起来之后，又暗暗懊恼再一次没能把握住机会。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜老牌DeFi的流动性危机</title>
-		<link>https://blockcoach.com/2026/202611/2026-11-25-A-shape-of-high-yield</link>
-		<guid>https://blockcoach.com/2026/202611/2026-11-25-A-shape-of-high-yield</guid>
-		<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[周三BTC继续在6万刀一线盘整。前段时间，教链的熊市建仓计划进入收官阶段，因此把最后一批弹药从Spark Savings里全部提了出来。]]></description>
 	</item>
   
 	</channel>
