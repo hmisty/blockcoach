@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜一份颇具共识潜力的BTC抗量子新方案</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-18-A-waystone-quantum-upgrade</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-18-A-waystone-quantum-upgrade</guid>
+		<pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[大饼（BTC）在45k一线徘徊了两天。近期在比特币社区快速涌现出多篇抗量子方案之后，今天凌晨，比特币开发者论坛上更新了一份颇具共识潜力的新方案。]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜一篇AI论文，如何被吹成比特币危机</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-17-A-ai-paper-bitcoin-crisis</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-17-A-ai-paper-bitcoin-crisis</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202611/2026-11-27-A-mnav-below-nav</guid>
 		<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[隔夜大饼（BTC）继续向上修复，上午已重新站到61k上方。天边乌云依然未散去，资管机构21Shares甚至给出了4.38万刀的极端情形（参见今天内参《六万关口：投降充分，确认未到》）。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜2026收官之战</title>
-		<link>https://blockcoach.com/2026/202611/2026-11-26-A-veterans-afraid-to-buy</link>
-		<guid>https://blockcoach.com/2026/202611/2026-11-26-A-veterans-afraid-to-buy</guid>
-		<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[大饼（BTC）隔夜最低回落至57.3k，早上却又突然反弹拉回6万刀上方。针扎下去的时候，喊着抄底的人反而不敢动了。拉起来之后，又暗暗懊恼再一次没能把握住机会。]]></description>
 	</item>
   
 	</channel>
