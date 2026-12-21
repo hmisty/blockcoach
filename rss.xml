@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜亚当·贝克：中本聪会移动他的币</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-21-A-adam-back-satoshi-coins</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-21-A-adam-back-satoshi-coins</guid>
+		<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[隔夜，大饼（BTC）还在46k附近震荡。清早，教链关注到了X上一段简短而有趣的对话，对话的内容是关于一个重大猜测：中本聪的那100多万枚币，也许会移动——恰逢比特币处于底层算法危机且周期涨幅开始呈现明显颓势的关键节点。]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜一份颇具共识潜力的BTC抗量子新方案</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-18-A-waystone-quantum-upgrade</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-18-A-waystone-quantum-upgrade</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202611/2026-11-30-A-wlfi-crash-sun-rights</guid>
 		<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[上周六中午，大饼还在59k上方震荡，WLFI闪崩了。一天之内，价格从0.035刀附近一个猛子扎到0.0158刀，创下历史新低，距离2025年9月的高点，已经回落了九成五以上[1]。市值一天之内腰斩，如今只剩4亿多刀。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜囤币公司卖币还债</title>
-		<link>https://blockcoach.com/2026/202611/2026-11-27-A-mnav-below-nav</link>
-		<guid>https://blockcoach.com/2026/202611/2026-11-27-A-mnav-below-nav</guid>
-		<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[隔夜大饼（BTC）继续向上修复，上午已重新站到61k上方。天边乌云依然未散去，资管机构21Shares甚至给出了4.38万刀的极端情形（参见今天内参《六万关口：投降充分，确认未到》）。]]></description>
 	</item>
   
 	</channel>
