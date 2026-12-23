@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜突发！Anthropic公开222篇密码学笔记：它没有说什么？</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-23-A-what-anthropic-didnt-say</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-23-A-what-anthropic-didnt-say</guid>
+		<pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[隔夜，大饼（BTC）从45k一线拉起来，最高摸到49k附近，ZEC涨得比它更欢。原因是Anthropic昨夜在GitHub公开了222篇密码学笔记[1]。]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜存下情绪，延迟行动</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-22-A-emotion-record-half-cycle</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-22-A-emotion-record-half-cycle</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202612/2026-12-02-A-buffett-passes-away</guid>
 		<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[隔夜，大饼从58k一线拉回60k上方，盘面刚有一点缓过来的意思，早上又骤然转跌，跌破6万刀。一早听到新闻，伯克希尔·哈撒韦公司发出一则很短的公告：公司名誉董事长沃伦·巴菲特（Warren Buffett）于当地时间12月1日安详离世，享年96岁[1]。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜AI没有破解RSA，出问题的是抗量子算法</title>
-		<link>https://blockcoach.com/2026/202612/2026-12-01-A-ai-rsa-rumor-lattice</link>
-		<guid>https://blockcoach.com/2026/202612/2026-12-01-A-ai-rsa-rumor-lattice</guid>
-		<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[昨晚大饼一度跌破59k，今早又拉回60k上方。11月28日，一个做应用开发的程序员在社交平台上发了一句话：某家前沿AI实验室，已经攻破了RSA-2048。没有实验室的名字，没有论文，也没有任何可以复现的东西。]]></description>
 	</item>
   
 	</channel>
