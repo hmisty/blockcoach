@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜底部何时反转</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-25-A-when-turning-upwards</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-25-A-when-turning-upwards</guid>
+		<pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[隔夜大饼（BTC）悄然站上49k。随着Anthropic 222篇密码学研究笔记公开，大家发现并没有针对BTC用的椭圆曲线secp256k1有任何破解迹象，市场似乎忽然感到一阵轻松。作为抗量子升级提案最初的联名提案人之一的开发者Antoine Poinsot说，如果事实表明secp256k1不存在已经或即将被破解的风险，他倾向于暂时不急于推动软分叉。]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜归零了</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-24-A-zeroed-out</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-24-A-zeroed-out</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202612/2026-12-04-A-panic-peak-full-position</guid>
 		<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[昨天下午教链打球时看了一眼手机，发现大饼（BTC）竟然跳水了。中午从59k直线坠落，下午四点一过，直接击穿11/21插针低点55.1k，一路跌到52k，跌穿了“已实现价格”（约52.8k）。到了晚上，市场恐慌情绪持续蔓延，价格进一步向下，最低竟然刺到50.8k，差一点就破5字头、再见4字头了。不消说，多头肯定是被血洗。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜创纪录的ETF流出，别怕</title>
-		<link>https://blockcoach.com/2026/202612/2026-12-03-A-etf-outflow-basis-trade</link>
-		<guid>https://blockcoach.com/2026/202612/2026-12-03-A-etf-outflow-basis-trade</guid>
-		<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[隔夜大饼（BTC）再度回落到59k附近。磨底的日子，最是难熬。风吹草动，草木皆兵，什么消息都像坏消息。曾经作为牛市发动机的美国现货BTC ETF，也成了失血的口子，越张越大。11月美国现货BTC ETF的净流出总额62亿美刀，创下诞生以来的单月最高纪录，超过了6月45.1亿美刀的前高[1]。截至12月1日，ETF已经连续10个交易日净流出，累计41.8亿美刀，其中12月1日单日3.14亿[2]。]]></description>
 	</item>
   
 	</channel>
