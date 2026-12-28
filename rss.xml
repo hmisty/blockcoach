@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜如果SHA-256被攻破</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-28-A-if-sha256-breaks</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-28-A-if-sha256-breaks</guid>
+		<pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[大饼（BTC）在5万刀上下磨了两天，Arthur Hayes的一句话却把话题拉到了比特币最底层的一道防线。他在接受采访时被问到，量子计算要发展到什么程度，才会让他失去信心、卖光持仓。他的回答很简短：SHA-256哈希函数被破解[3]。]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜底部何时反转</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-25-A-when-turning-upwards</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-25-A-when-turning-upwards</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202612/2026-12-05-A-the-second-dip</guid>
 		<pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[隔夜AI+量子恐慌继续发酵，大饼（BTC）继续跳水，5万刀一线惊魂未定，再次一个猛子扎到41.5k，到早晨勉强拉回到45k左右。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜满仓实证：AI+量子根本攻不破比特币</title>
-		<link>https://blockcoach.com/2026/202612/2026-12-04-A-panic-peak-full-position</link>
-		<guid>https://blockcoach.com/2026/202612/2026-12-04-A-panic-peak-full-position</guid>
-		<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[昨天下午教链打球时看了一眼手机，发现大饼（BTC）竟然跳水了。中午从59k直线坠落，下午四点一过，直接击穿11/21插针低点55.1k，一路跌到52k，跌穿了“已实现价格”（约52.8k）。到了晚上，市场恐慌情绪持续蔓延，价格进一步向下，最低竟然刺到50.8k，差一点就破5字头、再见4字头了。不消说，多头肯定是被血洗。]]></description>
 	</item>
   
 	</channel>
