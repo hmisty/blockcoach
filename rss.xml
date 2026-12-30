@@ -8,6 +8,14 @@
 		<atom:link href="https://blockcoach.com/rss.xml" rel="self" type="application/rss+xml"/>
 		
 	<item>
+		<title>刘教链｜黄金最差的一年，大饼同病相怜</title>
+		<link>https://blockcoach.com/2026/202612/2026-12-30-A-gold-worst-year-btc-loses</link>
+		<guid>https://blockcoach.com/2026/202612/2026-12-30-A-gold-worst-year-btc-loses</guid>
+		<pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+		<description><![CDATA[隔夜现货黄金跌至每盎司3550美刀附近，年内跌幅扩大到18%（相比1月底高点5608美刀更是跌去约37%），将创下2013年以来最差的年度表现。今早大饼（BTC）在48k一线，按去年收盘的88k计算，年内已经跌了45%。[1][2]]]></description>
+	</item>
+  
+	<item>
 		<title>刘教链｜如果SHA-256被攻破</title>
 		<link>https://blockcoach.com/2026/202612/2026-12-28-A-if-sha256-breaks</link>
 		<guid>https://blockcoach.com/2026/202612/2026-12-28-A-if-sha256-breaks</guid>
@@ -157,14 +165,6 @@
 		<guid>https://blockcoach.com/2026/202612/2026-12-06-A-tenyrs-12A</guid>
 		<pubDate>Sun, 06 Dec 2026 00:00:00 +0800</pubDate>
 		<description><![CDATA[按：本系列为实盘验证，用实践检验大饼是否值得普通人长期持有，不构成任何投资建议或示范，切忌盲信盲从。]]></description>
-	</item>
-  
-	<item>
-		<title>刘教链｜二次腰斩和最后一跌</title>
-		<link>https://blockcoach.com/2026/202612/2026-12-05-A-the-second-dip</link>
-		<guid>https://blockcoach.com/2026/202612/2026-12-05-A-the-second-dip</guid>
-		<pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
-		<description><![CDATA[隔夜AI+量子恐慌继续发酵，大饼（BTC）继续跳水，5万刀一线惊魂未定，再次一个猛子扎到41.5k，到早晨勉强拉回到45k左右。]]></description>
 	</item>
   
 	</channel>
